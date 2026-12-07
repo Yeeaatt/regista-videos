@@ -1,0 +1,66 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "WHO",
+     "size": 210
+    },
+    {
+     "text": "AM I?",
+     "size": 200,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "4 clues. Can you guess?",
+     "size": 56,
+     "at": 0.3
+    }
+   ],
+   "say": "Who am I? Four clues."
+  },
+  {
+   "type": "clues",
+   "head": "CLUE {n} / 4",
+   "clues": [
+    "I was born in 2007.",
+    "I scored at the Euros at 16.",
+    "I won the Euros at 17.",
+    "I won the World Cup at 19."
+   ],
+   "say": "I was born in two thousand seven. I scored at the Euros at sixteen. I won the Euros at seventeen. And the World Cup at nineteen. Three, two, one."
+  },
+  {
+   "type": "reveal",
+   "name": [
+    "LAMINE",
+    "YAMAL"
+   ],
+   "sub": "Spain · FC Barcelona",
+   "facts": [
+    "Youngest scorer in Euros history",
+    "Euro 2024 · World Cup 2026"
+   ],
+   "say": "It's Lamine Yamal! The youngest scorer in Euros history."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "DID YOU",
+    "GET IT?"
+   ],
+   "button": "COMMENT BELOW",
+   "follow": "Follow for more quizzes",
+   "say": "Did you get it? Tell me in the comments!"
+  }
+ ],
+ "caption": "Who am I? 🤔 4 clues – can you guess before the reveal? #quiz #football #soccer #yamal #barcelona #worldcup",
+ "title": "Who Am I? ⚽ Guess the Player #shorts",
+ "lang": "en",
+ "seed": 13,
+ "day": 3,
+ "format": "quiz"
+}

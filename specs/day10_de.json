@@ -1,0 +1,90 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "WM-FINALE",
+     "size": 150
+    },
+    {
+     "text": "2022",
+     "size": 220,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "Das verrückteste Finale ever?",
+     "size": 60,
+     "at": 0.3
+    }
+   ],
+   "say": "WM-Finale zweitausendzweiundzwanzig. Das verrückteste Finale aller Zeiten?"
+  },
+  {
+   "type": "timeline",
+   "head": "ARGENTINIEN – FRANKREICH",
+   "teams": [
+    "ARG",
+    "FRA"
+   ],
+   "start": "0 : 0",
+   "events": [
+    [
+     "36'",
+     "Argentinien führt 2:0",
+     "2 : 0",
+     "text"
+    ],
+    [
+     "81'",
+     "Mbappé: 2 Tore in 97 Sekunden",
+     "2 : 2",
+     "accent2"
+    ],
+    [
+     "108'",
+     "Messi trifft zum 3:2",
+     "3 : 2",
+     "text"
+    ],
+    [
+     "118'",
+     "Mbappé: Hattrick!",
+     "3 : 3",
+     "accent"
+    ]
+   ],
+   "say": "Argentinien führt zwei zu null. Dann trifft Mbappé zweimal in siebenundneunzig Sekunden. Messi bringt Argentinien wieder in Führung. Doch Mbappé macht den Hattrick."
+  },
+  {
+   "type": "reveal",
+   "name": [
+    "ELFMETER-",
+    "SCHIESSEN"
+   ],
+   "sub": "Argentinien gewinnt 4:2",
+   "facts": [
+    "Messi ist endlich Weltmeister"
+   ],
+   "say": "Im Elfmeterschießen gewinnt Argentinien. Messi ist endlich Weltmeister."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "BESTES",
+    "FINALE EVER?"
+   ],
+   "button": "SCHREIB'S IN DIE KOMMENTARE",
+   "follow": "Folge für mehr Geschichten",
+   "say": "Das beste Finale aller Zeiten? Schreib's in die Kommentare!"
+  }
+ ],
+ "caption": "WM-Finale 2022: 3:3, Mbappé-Hattrick, Elfmeterschießen 🤯 Das beste Finale aller Zeiten? #messi #mbappe #wm2022 #fußball",
+ "title": "Das verrückteste WM-Finale aller Zeiten? 🤯 #shorts",
+ "lang": "de",
+ "seed": 20,
+ "day": 10,
+ "format": "story"
+}

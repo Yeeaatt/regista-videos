@@ -1,0 +1,113 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "22 GAMES",
+     "size": 150
+    },
+    {
+     "text": "22 GOALS",
+     "size": 170,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "A new World Cup record",
+     "size": 70,
+     "color": "text",
+     "w": "Black",
+     "at": 0.4
+    }
+   ],
+   "say": "Twenty-two World Cup games. Twenty-two goals. A brand new record."
+  },
+  {
+   "type": "title",
+   "pill": "ALL-TIME WORLD CUP TOP SCORER",
+   "name": [
+    "KYLIAN",
+    "MBAPPÉ"
+   ],
+   "sub": "France",
+   "cards": [
+    [
+     "3",
+     "TOURNAMENTS"
+    ],
+    [
+     "22",
+     "GOALS"
+    ],
+    [
+     "22",
+     "GAMES"
+    ]
+   ],
+   "say": "Kylian Mbappé needed just three World Cups to get there."
+  },
+  {
+   "type": "rows",
+   "title": "HIS WORLD CUP GOALS",
+   "rows": [
+    [
+     "2018",
+     4
+    ],
+    [
+     "2022",
+     8
+    ],
+    [
+     "2026",
+     10
+    ]
+   ],
+   "total_label": "GOALS",
+   "say": "Four goals in 2018. Eight in 2022. And ten at the 2026 World Cup."
+  },
+  {
+   "type": "compare",
+   "pill": "ALL-TIME LIST",
+   "head": "Number one.",
+   "bars": [
+    [
+     "Mbappé",
+     "FRA",
+     22
+    ],
+    [
+     "Messi",
+     "ARG",
+     21
+    ],
+    [
+     "Klose",
+     "GER",
+     16
+    ]
+   ],
+   "foot": "Messi and Klose: passed.",
+   "say": "That took him past Messi on twenty-one, and Miroslav Klose on sixteen."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "HOW MANY",
+    "MORE?"
+   ],
+   "sub": "2030 is coming.",
+   "button": "COMMENT BELOW",
+   "follow": "Follow for more records",
+   "say": "How many more will he score? Tell me in the comments!"
+  }
+ ],
+ "caption": "22 games, 22 goals 🤯 Mbappé is the new all-time World Cup top scorer. How many more? #mbappe #worldcup #football #soccer #records",
+ "title": "Mbappé: 22 Games, 22 Goals – New World Cup Record 🤯 #shorts",
+ "lang": "en",
+ "seed": 11,
+ "day": 1,
+ "format": "record"
+}

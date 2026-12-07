@@ -1,0 +1,74 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "WUSSTEST",
+     "size": 150
+    },
+    {
+     "text": "DU?",
+     "size": 220,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "WM-Finale 2026: zum ersten Mal",
+     "size": 54,
+     "at": 0.35
+    },
+    {
+     "text": "eine Halbzeitshow.",
+     "size": 54,
+     "at": 0.35
+    }
+   ],
+   "say": "Wusstest du, dass es beim WM-Finale 2026 zum ersten Mal eine Halbzeitshow gab?"
+  },
+  {
+   "type": "bignum",
+   "num": "11",
+   "unit": "MINUTEN",
+   "ring": 0.18333333333333332,
+   "lines": [
+    {
+     "text": "Madonna · BTS · Shakira",
+     "size": 62
+    },
+    {
+     "text": "Justin Bieber · Burna Boy",
+     "size": 62
+    }
+   ],
+   "say": "Elf Minuten mit Madonna, BTS, Shakira, Justin Bieber und Burna Boy."
+  },
+  {
+   "type": "reveal",
+   "name": [
+    "RONALDO &",
+    "RONALDINHO"
+   ],
+   "sub": "standen mit Madonna auf der Bühne",
+   "facts": [],
+   "say": "Und Ronaldo und Ronaldinho standen mit Madonna auf der Bühne."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "TOP",
+    "ODER FLOP?"
+   ],
+   "button": "SCHREIB'S IN DIE KOMMENTARE",
+   "follow": "Folge für mehr Fakten",
+   "say": "Top oder Flop? Schreib's in die Kommentare!"
+  }
+ ],
+ "caption": "Die erste Halbzeitshow in einem WM-Finale 🎤 Madonna, BTS, Shakira, Bieber & Burna Boy. Top oder Flop? #wm2026 #bts #shakira #fußball",
+ "title": "Die erste WM-Finale-Halbzeitshow 🎤 #shorts",
+ "lang": "de",
+ "seed": 14,
+ "day": 4,
+ "format": "fact"
+}

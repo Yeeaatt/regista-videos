@@ -1,0 +1,308 @@
+{
+ "accounts": {
+  "de": {
+   "instagram": "17841449165707339",
+   "tiktok": "_000ckmBJUQPOZidKYakVZAPJtE0965G-a6U",
+   "youtube": "149116"
+  },
+  "en": {
+   "instagram": "17841467304060897",
+   "tiktok": "_000d-Et6d4RS8NgKn2EJLkShYa0q2zGwROA",
+   "youtube": "149121"
+  }
+ },
+ "times_berlin": {
+  "de": "18:00",
+  "en": "21:00"
+ },
+ "items": [
+  {
+   "date": "2026-12-03",
+   "lang": "de",
+   "day": 1,
+   "format": "record",
+   "file": "videos/day01_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day01_de.mp4",
+   "caption": "22 Spiele, 22 Tore 🤯 Mbappé ist der neue WM-Rekordtorschütze. Wie viele schafft er noch? #mbappe #wm2026 #fußball #rekord #messi #klose",
+   "youtube_title": "Mbappé: 22 Spiele, 22 Tore – neuer WM-Rekord 🤯 #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-03",
+   "lang": "en",
+   "day": 1,
+   "format": "record",
+   "file": "videos/day01_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day01_en.mp4",
+   "caption": "22 games, 22 goals 🤯 Mbappé is the new all-time World Cup top scorer. How many more? #mbappe #worldcup #football #soccer #records",
+   "youtube_title": "Mbappé: 22 Games, 22 Goals – New World Cup Record 🤯 #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-04",
+   "lang": "de",
+   "day": 2,
+   "format": "top5",
+   "file": "videos/day02_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day02_de.mp4",
+   "caption": "Die Top 5 WM-Torjäger aller Zeiten ⚽ Wer knackt Mbappé? #wm #fußball #mbappe #messi #klose #top5",
+   "youtube_title": "Die 5 besten WM-Torjäger aller Zeiten ⚽ #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-04",
+   "lang": "en",
+   "day": 2,
+   "format": "top5",
+   "file": "videos/day02_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day02_en.mp4",
+   "caption": "Top 5 World Cup scorers of all time ⚽ Who catches Mbappé? #worldcup #football #soccer #mbappe #messi #top5",
+   "youtube_title": "Top 5 World Cup Scorers of All Time ⚽ #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-05",
+   "lang": "de",
+   "day": 3,
+   "format": "quiz",
+   "file": "videos/day03_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day03_de.mp4",
+   "caption": "Wer bin ich? 🤔 4 Hinweise – errätst du's vor der Auflösung? #quiz #fußball #yamal #barcelona #spanien #wm2026",
+   "youtube_title": "Wer bin ich? ⚽ Errätst du den Spieler? #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-05",
+   "lang": "en",
+   "day": 3,
+   "format": "quiz",
+   "file": "videos/day03_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day03_en.mp4",
+   "caption": "Who am I? 🤔 4 clues – can you guess before the reveal? #quiz #football #soccer #yamal #barcelona #worldcup",
+   "youtube_title": "Who Am I? ⚽ Guess the Player #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-06",
+   "lang": "de",
+   "day": "v2-1",
+   "format": "v2-story",
+   "file": "videos/v2/d6_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/v2/d6_de.mp4",
+   "caption": "8,4 Sekunden ⏱️ Das schnellste Tor der Bundesliga-Geschichte – und ausgerechnet gegen Manuel Neuer 😳 Was war der größte Torwart-Patzer, den du je gesehen hast? 👇 #bundesliga #neuer #fcbayern #augsburg #fußball",
+   "youtube_title": "8,4 Sekunden gegen Manuel Neuer 😳 Schnellstes Bundesliga-Tor #shorts",
+   "posted": false,
+   "youtube_video_id": "975UfaX8Gts"
+  },
+  {
+   "date": "2026-12-06",
+   "lang": "en",
+   "day": "v2-1",
+   "format": "v2-story",
+   "file": "videos/v2/d6_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/v2/d6_en.mp4",
+   "caption": "8.4 seconds ⏱️ The fastest goal in Bundesliga history – and it's against Manuel Neuer 😳 What's the worst goalkeeper blunder you've ever seen? 👇 #bundesliga #neuer #bayern #football #soccer",
+   "youtube_title": "8.4 Seconds vs Manuel Neuer 😳 Fastest Bundesliga Goal Ever #shorts",
+   "posted": false,
+   "youtube_video_id": "Vf87IsX11_k"
+  },
+  {
+   "date": "hold-2026-12-06",
+   "lang": "de",
+   "day": 4,
+   "format": "fact",
+   "file": "videos/day04_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day04_de.mp4",
+   "caption": "Die erste Halbzeitshow in einem WM-Finale 🎤 Madonna, BTS, Shakira, Bieber & Burna Boy. Top oder Flop? #wm2026 #bts #shakira #fußball",
+   "youtube_title": "Die erste WM-Finale-Halbzeitshow 🎤 #shorts",
+   "posted": false
+  },
+  {
+   "date": "hold-2026-12-06",
+   "lang": "en",
+   "day": 4,
+   "format": "fact",
+   "file": "videos/day04_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day04_en.mp4",
+   "caption": "The first ever World Cup final halftime show 🎤 Madonna, BTS, Shakira, Bieber & Burna Boy. Hit or miss? #worldcup #bts #shakira #football",
+   "youtube_title": "The First Ever World Cup Final Halftime Show 🎤 #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-07",
+   "lang": "de",
+   "day": "v2-2",
+   "format": "v2-story",
+   "file": "videos/v2/d7_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/v2/d7_de.mp4",
+   "caption": "102 Tore in 100 Spielen 🤯 Harry Kane hat einen fast 60 Jahre alten Bundesliga-Rekord pulverisiert. Wer ist für dich gerade der beste Stürmer der Welt? 👇 #harrykane #fcbayern #bundesliga #rekord #fußball",
+   "youtube_title": "102 Tore in 100 Spielen 🤯 Harry Kane bricht 60 Jahre alten Rekord #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-07",
+   "lang": "en",
+   "day": "v2-2",
+   "format": "v2-story",
+   "file": "videos/v2/d7_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/v2/d7_en.mp4",
+   "caption": "Lens 1–9 Como 🤯 The biggest away win in Champions League history – from a club that went bankrupt less than 10 years ago. Who gets destroyed like that next? 👇 #como #championsleague #fabregas #football #soccer",
+   "youtube_title": "9-1 AWAY?! 🤯 Como Made Champions League History #shorts",
+   "posted": false
+  },
+  {
+   "date": "hold-2026-12-07",
+   "lang": "de",
+   "day": 5,
+   "format": "story",
+   "file": "videos/day05_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day05_de.mp4",
+   "caption": "WM-Finale 2026: 20:0 Schüsse, Rote Karte, Siegtor in der 106. Minute 🏆 Verdient? #wm2026 #spanien #argentinien #messi #fußball",
+   "youtube_title": "WM-Finale 2026 in 30 Sekunden 🏆 #shorts",
+   "posted": false
+  },
+  {
+   "date": "hold-2026-12-07",
+   "lang": "en",
+   "day": 5,
+   "format": "story",
+   "file": "videos/day05_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day05_en.mp4",
+   "caption": "World Cup final 2026: 20-0 shots, a red card and a 106th-minute winner 🏆 Deserved? #worldcup #spain #argentina #messi #football",
+   "youtube_title": "The 2026 World Cup Final in 30 Seconds 🏆 #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-08",
+   "lang": "de",
+   "day": "v2-3",
+   "format": "v2-story",
+   "file": "videos/v2/d8_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/v2/d8_de.mp4",
+   "caption": "Lens 1:9 Como 🤯 Der höchste Auswärtssieg der Champions-League-Geschichte – von einem Klub, der vor nicht mal 10 Jahren pleite war. Wer geht als Nächstes so unter? 👇 #como #championsleague #fabregas #fußball",
+   "youtube_title": "1:9 auswärts?! 🤯 Como schreibt Champions-League-Geschichte #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-08",
+   "lang": "en",
+   "day": "v2-3",
+   "format": "v2-story",
+   "file": "videos/v2/d8_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/v2/d8_en.mp4",
+   "caption": "102 goals in 100 games 🤯 Harry Kane smashed a Bundesliga record that stood for almost 60 years. Who's the best striker in the world right now? 👇 #harrykane #bayern #bundesliga #football #soccer",
+   "youtube_title": "102 Goals in 100 Games 🤯 Harry Kane Breaks a 60-Year Record #shorts",
+   "posted": false
+  },
+  {
+   "date": "hold-2026-12-08",
+   "lang": "de",
+   "day": 6,
+   "format": "record",
+   "file": "videos/day06_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day06_de.mp4",
+   "caption": "36 Tore in einer Premier-League-Saison 🤖 Haalands Rekord steht bis heute. #haaland #premierleague #mancity #fußball #rekord",
+   "youtube_title": "Haaland: 36 Tore in einer Saison 🤖 #shorts",
+   "posted": false
+  },
+  {
+   "date": "hold-2026-12-08",
+   "lang": "en",
+   "day": 6,
+   "format": "record",
+   "file": "videos/day06_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day06_en.mp4",
+   "caption": "36 goals in one Premier League season 🤖 Haaland's record still stands. #haaland #premierleague #mancity #football #soccer",
+   "youtube_title": "Haaland: 36 Goals in One Season 🤖 #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-09",
+   "lang": "de",
+   "day": 7,
+   "format": "top5",
+   "file": "videos/day07_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day07_de.mp4",
+   "caption": "Die schnellsten 100 Premier-League-Tore ⚡ Haaland brauchte nur 111 Spiele. #haaland #premierleague #kane #henry #fußball #top5",
+   "youtube_title": "Die schnellsten 100 Premier-League-Tore ⚡ #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-09",
+   "lang": "en",
+   "day": 7,
+   "format": "top5",
+   "file": "videos/day07_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day07_en.mp4",
+   "caption": "Fastest to 100 Premier League goals ⚡ Haaland needed just 111 games. #haaland #premierleague #kane #henry #football #top5",
+   "youtube_title": "Fastest to 100 Premier League Goals ⚡ #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-10",
+   "lang": "de",
+   "day": 8,
+   "format": "quiz",
+   "file": "videos/day08_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day08_de.mp4",
+   "caption": "Wer bin ich? 🤔 Geboren in Stuttgart, aufgewachsen in England. Errätst du's? #quiz #fußball #musiala #dfb #nationalmannschaft",
+   "youtube_title": "Wer bin ich? Errätst du den DFB-Star? 🤔 #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-10",
+   "lang": "en",
+   "day": 8,
+   "format": "quiz",
+   "file": "videos/day08_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day08_en.mp4",
+   "caption": "Who am I? 🤔 Born in Germany, raised in England. Can you guess? #quiz #football #soccer #musiala #germany #england",
+   "youtube_title": "Who Am I? Guess the Player 🤔 #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-11",
+   "lang": "de",
+   "day": 9,
+   "format": "fact",
+   "file": "videos/day09_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day09_de.mp4",
+   "caption": "Harry Kane: der erste englische Ballon-d'Or-Sieger seit Michael Owen 2001 🏆 Verdient? #kane #ballondor #fcbayern #fußball",
+   "youtube_title": "Harry Kane gewinnt den Ballon d'Or 🏆 #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-11",
+   "lang": "en",
+   "day": 9,
+   "format": "fact",
+   "file": "videos/day09_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day09_en.mp4",
+   "caption": "Harry Kane: the first English Ballon d'Or winner since Michael Owen in 2001 🏆 Deserved? #kane #ballondor #england #football",
+   "youtube_title": "Harry Kane Wins the Ballon d'Or 🏆 #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-12",
+   "lang": "de",
+   "day": 10,
+   "format": "story",
+   "file": "videos/day10_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day10_de.mp4",
+   "caption": "WM-Finale 2022: 3:3, Mbappé-Hattrick, Elfmeterschießen 🤯 Das beste Finale aller Zeiten? #messi #mbappe #wm2022 #fußball",
+   "youtube_title": "Das verrückteste WM-Finale aller Zeiten? 🤯 #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-12",
+   "lang": "en",
+   "day": 10,
+   "format": "story",
+   "file": "videos/day10_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/videos/day10_en.mp4",
+   "caption": "World Cup final 2022: 3-3, a Mbappé hat-trick and penalties 🤯 Best final ever? #messi #mbappe #worldcup #football #soccer",
+   "youtube_title": "The Craziest World Cup Final Ever? 🤯 #shorts",
+   "posted": false
+  }
+ ]
+}

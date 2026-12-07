@@ -1,0 +1,90 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "WORLD CUP",
+     "size": 150
+    },
+    {
+     "text": "FINAL 2022",
+     "size": 160,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "The craziest final ever?",
+     "size": 60,
+     "at": 0.3
+    }
+   ],
+   "say": "The 2022 World Cup final. The craziest final of all time?"
+  },
+  {
+   "type": "timeline",
+   "head": "ARGENTINA – FRANCE",
+   "teams": [
+    "ARG",
+    "FRA"
+   ],
+   "start": "0 : 0",
+   "events": [
+    [
+     "36'",
+     "Argentina lead 2-0",
+     "2 : 0",
+     "text"
+    ],
+    [
+     "81'",
+     "Mbappé: 2 goals in 97 seconds",
+     "2 : 2",
+     "accent2"
+    ],
+    [
+     "108'",
+     "Messi makes it 3-2",
+     "3 : 2",
+     "text"
+    ],
+    [
+     "118'",
+     "Mbappé: hat-trick!",
+     "3 : 3",
+     "accent"
+    ]
+   ],
+   "say": "Argentina lead two-nil. Then Mbappé scores twice in ninety-seven seconds. Messi puts Argentina back in front. But Mbappé completes his hat-trick."
+  },
+  {
+   "type": "reveal",
+   "name": [
+    "PENALTY",
+    "SHOOTOUT"
+   ],
+   "sub": "Argentina win 4-2",
+   "facts": [
+    "Messi is finally world champion"
+   ],
+   "say": "Argentina win the shootout. Messi is finally world champion."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "BEST FINAL",
+    "EVER?"
+   ],
+   "button": "COMMENT BELOW",
+   "follow": "Follow for more stories",
+   "say": "Best final ever? Tell me in the comments!"
+  }
+ ],
+ "caption": "World Cup final 2022: 3-3, a Mbappé hat-trick and penalties 🤯 Best final ever? #messi #mbappe #worldcup #football #soccer",
+ "title": "The Craziest World Cup Final Ever? 🤯 #shorts",
+ "lang": "en",
+ "seed": 20,
+ "day": 10,
+ "format": "story"
+}

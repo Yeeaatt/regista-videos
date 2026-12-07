@@ -1,0 +1,74 @@
+{
+ "channel": "MindYeet",
+ "youtube_account": "154657",
+ "time_berlin": "19:47",
+ "items": [
+  {
+   "date": "2026-12-06",
+   "file": "mindyeet/mindyeet_s01.mp4",
+   "youtube_title": "What If You Never Slept Again? 😵 #shorts",
+   "caption": "In 1964, a 17-year-old stayed awake for 11 days straight. Here's what happens to your brain without sleep. Full psychology videos on the channel 👉 @mindyeet\n#shorts #psychology #sleep #whatif #mindyeet",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/mindyeet/mindyeet_s01.mp4",
+   "n": 1,
+   "posted": false
+  },
+  {
+   "date": "2026-12-07",
+   "file": "mindyeet/mindyeet_s02.mp4",
+   "youtube_title": "What If Everyone Could Read Your Mind? 🧠 #shorts",
+   "caption": "One day of everyone hearing your thoughts… and the plot twist nobody expects. Full psychology videos on the channel 👉 @mindyeet\n#shorts #psychology #whatif #overthinking #mindyeet",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/mindyeet/mindyeet_s02.mp4",
+   "n": 2,
+   "posted": false
+  },
+  {
+   "date": "2026-12-08",
+   "file": "mindyeet/mindyeet_s03.mp4",
+   "youtube_title": "What If You Quit Your Phone for 30 Days? 📵 #shorts",
+   "caption": "Day 1: panic. Day 30: a different person. What happens when you stop checking your phone? Full psychology videos on the channel 👉 @mindyeet\n#shorts #psychology #phoneaddiction #whatif #mindyeet",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/mindyeet/mindyeet_s03.mp4",
+   "n": 3,
+   "posted": false
+  }
+ ],
+ "launch": [
+  {
+   "kind": "long",
+   "file": "mindyeet/mindyeet_ep01.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/mindyeet/mindyeet_ep01.mp4",
+   "title": "Nobody Is Looking At You (Science Proved It)",
+   "description": "You walk into a room, someone laughs, and your brain screams \"they're laughing at YOU.\" Spoiler: they're not. Psychologists call it the Spotlight Effect — and two famous experiments show just how wrong our brains get it. Plus 3 simple tricks to turn the spotlight off.\n\nMeet Yeet. He's about to find out nobody's watching. 👀\n\n⏱ Chapters\n0:00 Yeet walks into a party\n0:17 The embarrassing T-shirt experiment\n0:52 Why your brain lies to you\n1:26 The 2.5% song-tapping experiment\n2:02 3 tricks to turn the spotlight off\n2:58 The karaoke test\n3:18 You're under a tiny desk lamp\n\n📚 Sources\n• Gilovich, T., Medvec, V. H., & Savitsky, K. (2000). The spotlight effect in social judgment. Journal of Personality and Social Psychology, 78(2), 211–222.\n• Newton, E. L. (1990). The rocky road from actions to intentions. Doctoral dissertation, Stanford University.\n• Savitsky, K., & Gilovich, T. (2003). The illusion of transparency and the alleviation of speech anxiety. Journal of Experimental Social Psychology, 39(6), 618–625.\n\nSubscribe — don't worry, nobody's watching. 😉\n\n#psychology #spotlighteffect #MindYeet #anxiety #selfimprovement",
+   "tags": [
+    "spotlight effect",
+    "psychology",
+    "social anxiety",
+    "nobody is watching you",
+    "overthinking",
+    "confidence",
+    "gilovich",
+    "curse of knowledge",
+    "tapping experiment",
+    "embarrassment",
+    "self improvement",
+    "animated explainer",
+    "mindyeet",
+    "yeet"
+   ],
+   "publish_at": "2026-12-05T18:00:00+01:00"
+  },
+  {
+   "kind": "short",
+   "file": "mindyeet/mindyeet_s00_tapping.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/Yeeaatt/regista-videos@main/mindyeet/mindyeet_s00_tapping.mp4",
+   "title": "Why Nobody Gets Your Inside Jokes 🤔 #shorts",
+   "description": "Stanford, 1990: people tapped 120 famous songs on a table. Listeners guessed just 3. Here's why nobody gets your inside jokes. Full video on the channel 👉 @mindyeet\n#shorts #psychology #curseofknowledge #mindyeet",
+   "tags": [
+    "shorts",
+    "psychology",
+    "curse of knowledge",
+    "mindyeet"
+   ],
+   "publish_at": "2026-12-05T20:30:00+01:00"
+  }
+ ]
+}

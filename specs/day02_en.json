@@ -1,0 +1,79 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "TOP 5",
+     "size": 170
+    },
+    {
+     "text": "WORLD CUP",
+     "size": 140,
+     "color": "accent"
+    },
+    {
+     "text": "scorers of all time",
+     "size": 70,
+     "w": "Bold",
+     "color": "grey"
+    }
+   ],
+   "say": "The top five scorers in World Cup history."
+  },
+  {
+   "type": "ranking",
+   "title": "WORLD CUP GOALS",
+   "items": [
+    [
+     1,
+     "Kylian Mbappé",
+     "France",
+     22
+    ],
+    [
+     2,
+     "Lionel Messi",
+     "Argentina",
+     21
+    ],
+    [
+     3,
+     "Miroslav Klose",
+     "Germany",
+     16
+    ],
+    [
+     4,
+     "Ronaldo",
+     "Brazil",
+     15
+    ],
+    [
+     5,
+     "H. Kane / G. Müller",
+     "England / Germany",
+     14
+    ]
+   ],
+   "foot": "Number one in just 22 games.",
+   "say": "Number five: Harry Kane and Gerd Müller with fourteen. Number four: Ronaldo with fifteen. Number three: Miroslav Klose with sixteen. Number two: Messi with twenty-one. And number one: Mbappé with twenty-two."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "WHO CATCHES",
+    "MBAPPÉ?"
+   ],
+   "button": "COMMENT BELOW",
+   "follow": "Follow for more records",
+   "say": "Who will catch Mbappé? Tell me in the comments!"
+  }
+ ],
+ "caption": "Top 5 World Cup scorers of all time ⚽ Who catches Mbappé? #worldcup #football #soccer #mbappe #messi #top5",
+ "title": "Top 5 World Cup Scorers of All Time ⚽ #shorts",
+ "lang": "en",
+ "seed": 12,
+ "day": 2,
+ "format": "top5"
+}

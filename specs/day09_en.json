@@ -1,0 +1,90 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "DID YOU",
+     "size": 160
+    },
+    {
+     "text": "KNOW?",
+     "size": 200,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "Harry Kane: the first English",
+     "size": 56,
+     "at": 0.35
+    },
+    {
+     "text": "Ballon d'Or winner in 25 years",
+     "size": 56,
+     "at": 0.35
+    }
+   ],
+   "say": "Did you know Harry Kane is the first Englishman in twenty-five years to win the Ballon d'Or?"
+  },
+  {
+   "type": "bignum",
+   "num": "25",
+   "unit": "YEARS",
+   "ring": 1.0,
+   "lines": [
+    {
+     "text": "Michael Owen · 2001",
+     "size": 60,
+     "color": "grey"
+    },
+    {
+     "text": "Harry Kane · 2026",
+     "size": 66,
+     "color": "accent"
+    }
+   ],
+   "say": "The last one was Michael Owen, back in two thousand one."
+  },
+  {
+   "type": "ranking",
+   "title": "BALLON D'OR 2026",
+   "items": [
+    [
+     1,
+     "Harry Kane",
+     "Bayern Munich · England",
+     "1"
+    ],
+    [
+     2,
+     "Kylian Mbappé",
+     "Real Madrid · France",
+     "2"
+    ],
+    [
+     3,
+     "Lamine Yamal",
+     "Barcelona · Spain",
+     "3"
+    ]
+   ],
+   "say": "The Bayern striker beat Mbappé and Lamine Yamal to the award."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "DESERVED?"
+   ],
+   "button": "COMMENT BELOW",
+   "follow": "Follow for more facts",
+   "say": "Deserved? Tell me in the comments!"
+  }
+ ],
+ "caption": "Harry Kane: the first English Ballon d'Or winner since Michael Owen in 2001 🏆 Deserved? #kane #ballondor #england #football",
+ "title": "Harry Kane Wins the Ballon d'Or 🏆 #shorts",
+ "lang": "en",
+ "seed": 19,
+ "day": 9,
+ "format": "fact"
+}

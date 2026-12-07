@@ -1,0 +1,84 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "36 TORE",
+     "size": 190,
+     "color": "accent"
+    },
+    {
+     "text": "IN EINER SAISON",
+     "size": 100
+    }
+   ],
+   "say": "Sechsunddreißig Tore in einer einzigen Premier-League-Saison."
+  },
+  {
+   "type": "title",
+   "pill": "PREMIER LEAGUE 2022/23",
+   "name": [
+    "ERLING",
+    "HAALAND"
+   ],
+   "sub": "Manchester City",
+   "cards": [
+    [
+     "35",
+     "SPIELE"
+    ],
+    [
+     "36",
+     "TORE"
+    ],
+    [
+     "4",
+     "HATTRICKS"
+    ]
+   ],
+   "say": "Erling Haaland schaffte das in nur fünfunddreißig Spielen. Mit vier Hattricks."
+  },
+  {
+   "type": "compare",
+   "pill": "ALTER REKORD: 34",
+   "head": "Neuer Rekord.",
+   "bars": [
+    [
+     "Haaland",
+     "2022/23",
+     36
+    ],
+    [
+     "Shearer",
+     "1994/95",
+     34
+    ],
+    [
+     "Cole",
+     "1993/94",
+     34
+    ]
+   ],
+   "foot": "Shearer & Cole hatten 42 Spiele.",
+   "say": "Den alten Rekord hielten Shearer und Cole mit vierunddreißig Toren. Und die hatten zweiundvierzig Spiele."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "KNACKT ER",
+    "IHN SELBST?"
+   ],
+   "sub": "Der Rekord steht bis heute.",
+   "button": "SCHREIB'S IN DIE KOMMENTARE",
+   "follow": "Folge für mehr Rekorde",
+   "say": "Der Rekord steht bis heute. Knackt er ihn selbst? Schreib's in die Kommentare!"
+  }
+ ],
+ "caption": "36 Tore in einer Premier-League-Saison 🤖 Haalands Rekord steht bis heute. #haaland #premierleague #mancity #fußball #rekord",
+ "title": "Haaland: 36 Tore in einer Saison 🤖 #shorts",
+ "lang": "de",
+ "seed": 16,
+ "day": 6,
+ "format": "record"
+}

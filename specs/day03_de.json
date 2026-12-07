@@ -1,0 +1,66 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "WER",
+     "size": 210
+    },
+    {
+     "text": "BIN ICH?",
+     "size": 180,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "4 Hinweise. Errätst du's?",
+     "size": 56,
+     "at": 0.3
+    }
+   ],
+   "say": "Wer bin ich? Vier Hinweise."
+  },
+  {
+   "type": "clues",
+   "head": "HINWEIS {n} / 4",
+   "clues": [
+    "Ich bin 2007 geboren.",
+    "Mit 16 traf ich bei der EM.",
+    "Mit 17 wurde ich Europameister.",
+    "Mit 19 wurde ich Weltmeister."
+   ],
+   "say": "Ich bin zweitausendsieben geboren. Mit sechzehn traf ich bei der EM. Mit siebzehn wurde ich Europameister. Und mit neunzehn Weltmeister. Drei, zwei, eins."
+  },
+  {
+   "type": "reveal",
+   "name": [
+    "LAMINE",
+    "YAMAL"
+   ],
+   "sub": "Spanien · FC Barcelona",
+   "facts": [
+    "Jüngster Torschütze der EM-Geschichte",
+    "Europameister 2024 · Weltmeister 2026"
+   ],
+   "say": "Es ist Lamine Yamal! Der jüngste Torschütze der EM-Geschichte."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "HAST DU'S",
+    "GEWUSST?"
+   ],
+   "button": "SCHREIB'S IN DIE KOMMENTARE",
+   "follow": "Folge für mehr Quizze",
+   "say": "Hast du's erraten? Schreib's in die Kommentare!"
+  }
+ ],
+ "caption": "Wer bin ich? 🤔 4 Hinweise – errätst du's vor der Auflösung? #quiz #fußball #yamal #barcelona #spanien #wm2026",
+ "title": "Wer bin ich? ⚽ Errätst du den Spieler? #shorts",
+ "lang": "de",
+ "seed": 13,
+ "day": 3,
+ "format": "quiz"
+}

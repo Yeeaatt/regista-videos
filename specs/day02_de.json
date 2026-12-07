@@ -1,0 +1,79 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "DIE TOP 5",
+     "size": 150
+    },
+    {
+     "text": "WM-TORJÄGER",
+     "size": 130,
+     "color": "accent"
+    },
+    {
+     "text": "aller Zeiten",
+     "size": 70,
+     "w": "Bold",
+     "color": "grey"
+    }
+   ],
+   "say": "Die fünf besten Torjäger der WM-Geschichte."
+  },
+  {
+   "type": "ranking",
+   "title": "WM-TORE",
+   "items": [
+    [
+     1,
+     "Kylian Mbappé",
+     "Frankreich",
+     22
+    ],
+    [
+     2,
+     "Lionel Messi",
+     "Argentinien",
+     21
+    ],
+    [
+     3,
+     "Miroslav Klose",
+     "Deutschland",
+     16
+    ],
+    [
+     4,
+     "Ronaldo",
+     "Brasilien",
+     15
+    ],
+    [
+     5,
+     "G. Müller / H. Kane",
+     "Deutschland / England",
+     14
+    ]
+   ],
+   "foot": "Platz 1 nach nur 22 Spielen.",
+   "say": "Platz fünf: Gerd Müller und Harry Kane mit vierzehn. Platz vier: Ronaldo mit fünfzehn. Platz drei: Miroslav Klose mit sechzehn. Platz zwei: Messi mit einundzwanzig. Und Platz eins: Mbappé mit zweiundzwanzig."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "WER KNACKT",
+    "MBAPPÉ?"
+   ],
+   "button": "SCHREIB'S IN DIE KOMMENTARE",
+   "follow": "Folge für mehr Rekorde",
+   "say": "Wer knackt Mbappé? Schreib's in die Kommentare!"
+  }
+ ],
+ "caption": "Die Top 5 WM-Torjäger aller Zeiten ⚽ Wer knackt Mbappé? #wm #fußball #mbappe #messi #klose #top5",
+ "title": "Die 5 besten WM-Torjäger aller Zeiten ⚽ #shorts",
+ "lang": "de",
+ "seed": 12,
+ "day": 2,
+ "format": "top5"
+}

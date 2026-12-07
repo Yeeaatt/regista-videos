@@ -1,0 +1,65 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "WHO",
+     "size": 210
+    },
+    {
+     "text": "AM I?",
+     "size": 200,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "4 clues. Can you guess?",
+     "size": 56,
+     "at": 0.3
+    }
+   ],
+   "say": "Who am I? Four clues."
+  },
+  {
+   "type": "clues",
+   "head": "CLUE {n} / 4",
+   "clues": [
+    "I was born in Stuttgart in 2003.",
+    "I grew up in England.",
+    "I played for England's youth teams.",
+    "Now I play for Germany."
+   ],
+   "say": "I was born in Stuttgart in two thousand three. I grew up in England. I played for England's youth teams. But now I play for Germany. Three, two, one."
+  },
+  {
+   "type": "reveal",
+   "name": [
+    "JAMAL",
+    "MUSIALA"
+   ],
+   "sub": "Germany",
+   "facts": [
+    "Born in Stuttgart, raised in England"
+   ],
+   "say": "It's Jamal Musiala!"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "DID YOU",
+    "GET IT?"
+   ],
+   "button": "COMMENT BELOW",
+   "follow": "Follow for more quizzes",
+   "say": "Did you get it? Tell me in the comments!"
+  }
+ ],
+ "caption": "Who am I? 🤔 Born in Germany, raised in England. Can you guess? #quiz #football #soccer #musiala #germany #england",
+ "title": "Who Am I? Guess the Player 🤔 #shorts",
+ "lang": "en",
+ "seed": 18,
+ "day": 8,
+ "format": "quiz"
+}

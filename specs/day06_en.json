@@ -1,0 +1,84 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "36 GOALS",
+     "size": 190,
+     "color": "accent"
+    },
+    {
+     "text": "IN ONE SEASON",
+     "size": 110
+    }
+   ],
+   "say": "Thirty-six goals in a single Premier League season."
+  },
+  {
+   "type": "title",
+   "pill": "PREMIER LEAGUE 2022/23",
+   "name": [
+    "ERLING",
+    "HAALAND"
+   ],
+   "sub": "Manchester City",
+   "cards": [
+    [
+     "35",
+     "GAMES"
+    ],
+    [
+     "36",
+     "GOALS"
+    ],
+    [
+     "4",
+     "HAT-TRICKS"
+    ]
+   ],
+   "say": "Erling Haaland did it in just thirty-five games. With four hat-tricks."
+  },
+  {
+   "type": "compare",
+   "pill": "OLD RECORD: 34",
+   "head": "New record.",
+   "bars": [
+    [
+     "Haaland",
+     "2022/23",
+     36
+    ],
+    [
+     "Shearer",
+     "1994/95",
+     34
+    ],
+    [
+     "Cole",
+     "1993/94",
+     34
+    ]
+   ],
+   "foot": "Shearer & Cole had 42 games.",
+   "say": "The old record was thirty-four, by Shearer and Cole. And they had forty-two games."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "CAN HE",
+    "BEAT IT?"
+   ],
+   "sub": "The record still stands.",
+   "button": "COMMENT BELOW",
+   "follow": "Follow for more records",
+   "say": "The record still stands. Can he beat his own record? Tell me in the comments!"
+  }
+ ],
+ "caption": "36 goals in one Premier League season 🤖 Haaland's record still stands. #haaland #premierleague #mancity #football #soccer",
+ "title": "Haaland: 36 Goals in One Season 🤖 #shorts",
+ "lang": "en",
+ "seed": 16,
+ "day": 6,
+ "format": "record"
+}

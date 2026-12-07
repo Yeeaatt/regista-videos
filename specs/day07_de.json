@@ -1,0 +1,79 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "100 TORE",
+     "size": 180,
+     "color": "accent"
+    },
+    {
+     "text": "IN DER PREMIER LEAGUE",
+     "size": 70
+    },
+    {
+     "text": "Wer war am schnellsten?",
+     "size": 64,
+     "w": "Bold",
+     "color": "grey"
+    }
+   ],
+   "say": "Wer schoss am schnellsten hundert Tore in der Premier League?"
+  },
+  {
+   "type": "ranking",
+   "title": "SPIELE BIS ZUM 100. TOR",
+   "items": [
+    [
+     1,
+     "Erling Haaland",
+     "2025",
+     111
+    ],
+    [
+     2,
+     "Alan Shearer",
+     "1995",
+     124
+    ],
+    [
+     3,
+     "Harry Kane",
+     "2018",
+     141
+    ],
+    [
+     4,
+     "Sergio Agüero",
+     "2016",
+     147
+    ],
+    [
+     5,
+     "Thierry Henry",
+     "2004",
+     160
+    ]
+   ],
+   "foot": "13 Spiele schneller als Shearer.",
+   "say": "Platz fünf: Thierry Henry mit hundertsechzig Spielen. Platz vier: Agüero mit hundertsiebenundvierzig. Platz drei: Harry Kane mit hunderteinundvierzig. Platz zwei: Alan Shearer mit hundertvierundzwanzig. Und Platz eins: Haaland mit nur hundertelf."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "SCHAFFT ER",
+    "DIE 200?"
+   ],
+   "button": "SCHREIB'S IN DIE KOMMENTARE",
+   "follow": "Folge für mehr Rekorde",
+   "say": "Wann schafft er die zweihundert? Schreib's in die Kommentare!"
+  }
+ ],
+ "caption": "Die schnellsten 100 Premier-League-Tore ⚡ Haaland brauchte nur 111 Spiele. #haaland #premierleague #kane #henry #fußball #top5",
+ "title": "Die schnellsten 100 Premier-League-Tore ⚡ #shorts",
+ "lang": "de",
+ "seed": 17,
+ "day": 7,
+ "format": "top5"
+}

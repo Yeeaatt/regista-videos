@@ -1,0 +1,65 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "WER",
+     "size": 210
+    },
+    {
+     "text": "BIN ICH?",
+     "size": 180,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "4 Hinweise. Errätst du's?",
+     "size": 56,
+     "at": 0.3
+    }
+   ],
+   "say": "Wer bin ich? Vier Hinweise."
+  },
+  {
+   "type": "clues",
+   "head": "HINWEIS {n} / 4",
+   "clues": [
+    "Ich bin 2003 in Stuttgart geboren.",
+    "Aufgewachsen bin ich in England.",
+    "Ich spielte für Englands Jugend.",
+    "Heute spiele ich für Deutschland."
+   ],
+   "say": "Ich bin zweitausenddrei in Stuttgart geboren. Aufgewachsen bin ich in England. Ich spielte für Englands Jugendteams. Und heute spiele ich für Deutschland. Drei, zwei, eins."
+  },
+  {
+   "type": "reveal",
+   "name": [
+    "JAMAL",
+    "MUSIALA"
+   ],
+   "sub": "Deutschland",
+   "facts": [
+    "Geboren in Stuttgart, groß geworden in England"
+   ],
+   "say": "Es ist Jamal Musiala!"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "HAST DU'S",
+    "GEWUSST?"
+   ],
+   "button": "SCHREIB'S IN DIE KOMMENTARE",
+   "follow": "Folge für mehr Quizze",
+   "say": "Hast du's erraten? Schreib's in die Kommentare!"
+  }
+ ],
+ "caption": "Wer bin ich? 🤔 Geboren in Stuttgart, aufgewachsen in England. Errätst du's? #quiz #fußball #musiala #dfb #nationalmannschaft",
+ "title": "Wer bin ich? Errätst du den DFB-Star? 🤔 #shorts",
+ "lang": "de",
+ "seed": 18,
+ "day": 8,
+ "format": "quiz"
+}

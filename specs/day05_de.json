@@ -1,0 +1,96 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "WM-FINALE",
+     "size": 150
+    },
+    {
+     "text": "2026",
+     "size": 220,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "Spanien gegen Argentinien",
+     "size": 60,
+     "at": 0.3
+    }
+   ],
+   "say": "WM-Finale 2026. Spanien gegen Argentinien."
+  },
+  {
+   "type": "timeline",
+   "head": "DAS FINALE",
+   "teams": [
+    "ESP",
+    "ARG"
+   ],
+   "start": "0 : 0",
+   "events": [
+    [
+     "90'",
+     "Kein Tor nach 90 Minuten",
+     null,
+     "grey"
+    ],
+    [
+     "93'",
+     "Rot für Enzo Fernández",
+     null,
+     "accent2"
+    ],
+    [
+     "106'",
+     "Ferran Torres trifft!",
+     "1 : 0",
+     "accent"
+    ]
+   ],
+   "say": "Neunzig Minuten lang kein Tor. In der dreiundneunzigsten Minute sieht Enzo Fernández Rot. Dann, in der hundertsechsten Minute: Ferran Torres!"
+  },
+  {
+   "type": "bignum",
+   "num": "20:0",
+   "unit": "SCHÜSSE",
+   "ring": 1.0,
+   "lines": [
+    {
+     "text": "bis zum Siegtor",
+     "size": 60,
+     "color": "grey",
+     "w": "Bold"
+    }
+   ],
+   "say": "Bis zum Siegtor stand es bei den Schüssen zwanzig zu null."
+  },
+  {
+   "type": "reveal",
+   "name": [
+    "SPANIEN",
+    "WELTMEISTER"
+   ],
+   "sub": "Zum zweiten Mal nach 2010",
+   "facts": [],
+   "say": "Spanien ist zum zweiten Mal Weltmeister."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "VERDIENT?"
+   ],
+   "button": "SCHREIB'S IN DIE KOMMENTARE",
+   "follow": "Folge für mehr Geschichten",
+   "say": "Verdient? Schreib's in die Kommentare!"
+  }
+ ],
+ "caption": "WM-Finale 2026: 20:0 Schüsse, Rote Karte, Siegtor in der 106. Minute 🏆 Verdient? #wm2026 #spanien #argentinien #messi #fußball",
+ "title": "WM-Finale 2026 in 30 Sekunden 🏆 #shorts",
+ "lang": "de",
+ "seed": 15,
+ "day": 5,
+ "format": "story"
+}

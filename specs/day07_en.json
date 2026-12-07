@@ -1,0 +1,79 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "100 GOALS",
+     "size": 180,
+     "color": "accent"
+    },
+    {
+     "text": "IN THE PREMIER LEAGUE",
+     "size": 70
+    },
+    {
+     "text": "Who got there fastest?",
+     "size": 64,
+     "w": "Bold",
+     "color": "grey"
+    }
+   ],
+   "say": "Who reached a hundred Premier League goals the fastest?"
+  },
+  {
+   "type": "ranking",
+   "title": "GAMES TO 100 GOALS",
+   "items": [
+    [
+     1,
+     "Erling Haaland",
+     "2025",
+     111
+    ],
+    [
+     2,
+     "Alan Shearer",
+     "1995",
+     124
+    ],
+    [
+     3,
+     "Harry Kane",
+     "2018",
+     141
+    ],
+    [
+     4,
+     "Sergio Agüero",
+     "2016",
+     147
+    ],
+    [
+     5,
+     "Thierry Henry",
+     "2004",
+     160
+    ]
+   ],
+   "foot": "13 games faster than Shearer.",
+   "say": "Number five: Thierry Henry in a hundred and sixty games. Number four: Agüero in a hundred and forty-seven. Number three: Harry Kane in a hundred and forty-one. Number two: Alan Shearer in a hundred and twenty-four. And number one: Haaland in just a hundred and eleven."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "WHEN DOES",
+    "HE HIT 200?"
+   ],
+   "button": "COMMENT BELOW",
+   "follow": "Follow for more records",
+   "say": "When will he hit two hundred? Tell me in the comments!"
+  }
+ ],
+ "caption": "Fastest to 100 Premier League goals ⚡ Haaland needed just 111 games. #haaland #premierleague #kane #henry #football #top5",
+ "title": "Fastest to 100 Premier League Goals ⚡ #shorts",
+ "lang": "en",
+ "seed": 17,
+ "day": 7,
+ "format": "top5"
+}

@@ -1,0 +1,90 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "WUSSTEST",
+     "size": 150
+    },
+    {
+     "text": "DU?",
+     "size": 220,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "Harry Kane: erster englischer",
+     "size": 56,
+     "at": 0.35
+    },
+    {
+     "text": "Ballon-d'Or-Sieger seit 25 Jahren",
+     "size": 56,
+     "at": 0.35
+    }
+   ],
+   "say": "Wusstest du, dass Harry Kane der erste Engländer seit fünfundzwanzig Jahren ist, der den Ballon d'Or gewonnen hat?"
+  },
+  {
+   "type": "bignum",
+   "num": "25",
+   "unit": "JAHRE",
+   "ring": 1.0,
+   "lines": [
+    {
+     "text": "Michael Owen · 2001",
+     "size": 60,
+     "color": "grey"
+    },
+    {
+     "text": "Harry Kane · 2026",
+     "size": 66,
+     "color": "accent"
+    }
+   ],
+   "say": "Der letzte war Michael Owen im Jahr zweitausendeins."
+  },
+  {
+   "type": "ranking",
+   "title": "BALLON D'OR 2026",
+   "items": [
+    [
+     1,
+     "Harry Kane",
+     "FC Bayern · England",
+     "1"
+    ],
+    [
+     2,
+     "Kylian Mbappé",
+     "Real Madrid · Frankreich",
+     "2"
+    ],
+    [
+     3,
+     "Lamine Yamal",
+     "FC Barcelona · Spanien",
+     "3"
+    ]
+   ],
+   "say": "Der Bayern-Stürmer setzte sich gegen Mbappé und Lamine Yamal durch."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "VERDIENT?"
+   ],
+   "button": "SCHREIB'S IN DIE KOMMENTARE",
+   "follow": "Folge für mehr Fakten",
+   "say": "Verdient? Schreib's in die Kommentare!"
+  }
+ ],
+ "caption": "Harry Kane: der erste englische Ballon-d'Or-Sieger seit Michael Owen 2001 🏆 Verdient? #kane #ballondor #fcbayern #fußball",
+ "title": "Harry Kane gewinnt den Ballon d'Or 🏆 #shorts",
+ "lang": "de",
+ "seed": 19,
+ "day": 9,
+ "format": "fact"
+}

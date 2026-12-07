@@ -1,0 +1,96 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "WORLD CUP",
+     "size": 150
+    },
+    {
+     "text": "FINAL 2026",
+     "size": 160,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "Spain vs Argentina",
+     "size": 60,
+     "at": 0.3
+    }
+   ],
+   "say": "The 2026 World Cup final. Spain against Argentina."
+  },
+  {
+   "type": "timeline",
+   "head": "THE FINAL",
+   "teams": [
+    "ESP",
+    "ARG"
+   ],
+   "start": "0 : 0",
+   "events": [
+    [
+     "90'",
+     "No goals after 90 minutes",
+     null,
+     "grey"
+    ],
+    [
+     "93'",
+     "Red card: Enzo Fernández",
+     null,
+     "accent2"
+    ],
+    [
+     "106'",
+     "Ferran Torres scores!",
+     "1 : 0",
+     "accent"
+    ]
+   ],
+   "say": "Ninety minutes, no goals. In the ninety-third minute, Enzo Fernández is sent off. Then, in the hundred and sixth minute: Ferran Torres!"
+  },
+  {
+   "type": "bignum",
+   "num": "20:0",
+   "unit": "SHOTS",
+   "ring": 1.0,
+   "lines": [
+    {
+     "text": "before the winner",
+     "size": 60,
+     "color": "grey",
+     "w": "Bold"
+    }
+   ],
+   "say": "Before the winner, the shots were twenty to zero."
+  },
+  {
+   "type": "reveal",
+   "name": [
+    "SPAIN",
+    "CHAMPIONS"
+   ],
+   "sub": "Second World Cup after 2010",
+   "facts": [],
+   "say": "Spain are world champions for the second time."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "DESERVED?"
+   ],
+   "button": "COMMENT BELOW",
+   "follow": "Follow for more stories",
+   "say": "Deserved? Tell me in the comments!"
+  }
+ ],
+ "caption": "World Cup final 2026: 20-0 shots, a red card and a 106th-minute winner 🏆 Deserved? #worldcup #spain #argentina #messi #football",
+ "title": "The 2026 World Cup Final in 30 Seconds 🏆 #shorts",
+ "lang": "en",
+ "seed": 15,
+ "day": 5,
+ "format": "story"
+}

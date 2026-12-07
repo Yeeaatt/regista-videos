@@ -1,0 +1,113 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "text": "22 SPIELE",
+     "size": 150
+    },
+    {
+     "text": "22 TORE",
+     "size": 170,
+     "color": "accent"
+    }
+   ],
+   "subs": [
+    {
+     "text": "Neuer WM-Rekord",
+     "size": 70,
+     "color": "text",
+     "w": "Black",
+     "at": 0.4
+    }
+   ],
+   "say": "Zweiundzwanzig WM-Spiele. Zweiundzwanzig Tore. Ein neuer Rekord."
+  },
+  {
+   "type": "title",
+   "pill": "WM-REKORDTORSCHÜTZE",
+   "name": [
+    "KYLIAN",
+    "MBAPPÉ"
+   ],
+   "sub": "Frankreich",
+   "cards": [
+    [
+     "3",
+     "TURNIERE"
+    ],
+    [
+     "22",
+     "TORE"
+    ],
+    [
+     "22",
+     "SPIELE"
+    ]
+   ],
+   "say": "Kylian Mbappé brauchte dafür nur drei Weltmeisterschaften."
+  },
+  {
+   "type": "rows",
+   "title": "SEINE WM-TORE",
+   "rows": [
+    [
+     "WM 2018",
+     4
+    ],
+    [
+     "WM 2022",
+     8
+    ],
+    [
+     "WM 2026",
+     10
+    ]
+   ],
+   "total_label": "TORE",
+   "say": "Vier Tore 2018. Acht Tore 2022. Und zehn bei der WM 2026."
+  },
+  {
+   "type": "compare",
+   "pill": "DIE EWIGE BESTENLISTE",
+   "head": "Platz 1.",
+   "bars": [
+    [
+     "Mbappé",
+     "FRA",
+     22
+    ],
+    [
+     "Messi",
+     "ARG",
+     21
+    ],
+    [
+     "Klose",
+     "GER",
+     16
+    ]
+   ],
+   "foot": "Klose und Messi: überholt.",
+   "say": "Damit überholte er Messi mit einundzwanzig und Miroslav Klose mit sechzehn Toren."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "WIE VIELE",
+    "NOCH?"
+   ],
+   "sub": "WM 2030 kommt.",
+   "button": "SCHREIB'S IN DIE KOMMENTARE",
+   "follow": "Folge für mehr Rekorde",
+   "say": "Wie viele Tore schafft er noch? Schreib's in die Kommentare!"
+  }
+ ],
+ "caption": "22 Spiele, 22 Tore 🤯 Mbappé ist der neue WM-Rekordtorschütze. Wie viele schafft er noch? #mbappe #wm2026 #fußball #rekord #messi #klose",
+ "title": "Mbappé: 22 Spiele, 22 Tore – neuer WM-Rekord 🤯 #shorts",
+ "lang": "de",
+ "seed": 11,
+ "day": 1,
+ "format": "record"
+}
