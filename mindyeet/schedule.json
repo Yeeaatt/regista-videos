@@ -4,30 +4,30 @@
  "time_berlin": "19:47",
  "items": [
   {
-   "date": "2026-12-06",
-   "file": "mindyeet/mindyeet_s01.mp4",
-   "youtube_title": "What If You Never Slept Again? 😵 #shorts",
-   "caption": "In 1964, a 17-year-old stayed awake for 11 days straight. Here's what happens to your brain without sleep. Full psychology videos on the channel 👉 @mindyeet\n#shorts #psychology #sleep #whatif #mindyeet",
-   "video_url": "https://yeeaatt.github.io/regista-videos/mindyeet/mindyeet_s01.mp4",
-   "n": 1,
-   "posted": false
-  },
-  {
-   "date": "2026-12-07",
-   "file": "mindyeet/mindyeet_s02.mp4",
-   "youtube_title": "What If Everyone Could Read Your Mind? 🧠 #shorts",
-   "caption": "One day of everyone hearing your thoughts… and the plot twist nobody expects. Full psychology videos on the channel 👉 @mindyeet\n#shorts #psychology #whatif #overthinking #mindyeet",
-   "video_url": "https://yeeaatt.github.io/regista-videos/mindyeet/mindyeet_s02.mp4",
-   "n": 2,
-   "posted": false
-  },
-  {
    "date": "2026-12-08",
    "file": "mindyeet/mindyeet_s03.mp4",
    "youtube_title": "What If You Quit Your Phone for 30 Days? 📵 #shorts",
    "caption": "Day 1: panic. Day 30: a different person. What happens when you stop checking your phone? Full psychology videos on the channel 👆\n#shorts #psychology #phoneaddiction #whatif #mindyeet",
    "video_url": "https://yeeaatt.github.io/regista-videos/mindyeet/mindyeet_s03.mp4",
    "n": 3,
+   "posted": false
+  },
+  {
+   "date": "2026-12-09",
+   "file": "mindyeet/mindyeet_s01.mp4",
+   "youtube_title": "What If You Never Slept Again? 😵 #shorts",
+   "caption": "In 1964, a 17-year-old stayed awake for 11 days straight. Here's what happens to your brain without sleep. Full psychology videos on the channel 👆\n#shorts #psychology #sleep #whatif #mindyeet",
+   "video_url": "https://yeeaatt.github.io/regista-videos/mindyeet/mindyeet_s01.mp4",
+   "n": 1,
+   "posted": false
+  },
+  {
+   "date": "2026-12-10",
+   "file": "mindyeet/mindyeet_s02.mp4",
+   "youtube_title": "What If Everyone Could Read Your Mind? 🧠 #shorts",
+   "caption": "One day of everyone hearing your thoughts… and the plot twist nobody expects. Full psychology videos on the channel 👆\n#shorts #psychology #whatif #overthinking #mindyeet",
+   "video_url": "https://yeeaatt.github.io/regista-videos/mindyeet/mindyeet_s02.mp4",
+   "n": 2,
    "posted": false
   }
  ],
