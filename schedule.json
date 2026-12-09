@@ -241,6 +241,17 @@
   {
    "date": "2026-12-09",
    "lang": "en",
+   "day": "v2",
+   "format": "v2-story",
+   "file": "videos/v2/d9_en.mp4",
+   "video_url": "https://yeeaatt.github.io/regista-videos/videos/v2/d9_en.mp4",
+   "caption": "He broke his neck. And kept playing 😳 Bert Trautmann, FA Cup final, Wembley 1956. 1 = hero, 2 = insane. What do you say? 👇 #football #mancity #facup #goalkeeper #footballhistory",
+   "youtube_title": "He Broke His Neck. And Kept Playing 😳 #shorts",
+   "posted": false
+  },
+  {
+   "date": "hold-2026-12-09",
+   "lang": "en",
    "day": 7,
    "format": "top5",
    "file": "videos/day07_en.mp4",
@@ -273,6 +284,17 @@
   },
   {
    "date": "2026-12-10",
+   "lang": "en",
+   "day": "v2",
+   "format": "v2-story",
+   "file": "videos/v2/d10_en.mp4",
+   "video_url": "https://yeeaatt.github.io/regista-videos/videos/v2/d10_en.mp4",
+   "caption": "A police dog bit him. It saved the whole club 🐕 Torquay vs Crewe, 1987. Who's the real hero: 1 = the goalscorer, 2 = the dog? 👇 #football #torquay #policedog #footballhistory #storytime",
+   "youtube_title": "A Police Dog Bit Him. It Saved the Whole Club 🐕 #shorts",
+   "posted": false
+  },
+  {
+   "date": "hold-2026-12-10",
    "lang": "en",
    "day": 8,
    "format": "quiz",
