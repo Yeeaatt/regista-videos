@@ -349,7 +349,7 @@
       "posted": false
     },
     {
-      "date": "2026-12-12",
+      "date": "hold-2026-12-12",
       "lang": "de",
       "day": 10,
       "format": "story",
@@ -368,6 +368,17 @@
       "video_url": "https://yeeaatt.github.io/regista-videos/videos/day10_en.mp4",
       "caption": "World Cup final 2022: 3-3, a Mbappé hat-trick and penalties 🤯 Best final ever? #messi #mbappe #worldcup #football #soccer",
       "youtube_title": "The Craziest World Cup Final Ever? 🤯 #shorts",
+      "posted": false
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "de",
+      "day": "v2-7",
+      "format": "v2-story",
+      "file": "videos/v2/d12_de.mp4",
+      "video_url": "https://yeeaatt.github.io/regista-videos/videos/v2/d12_de.mp4",
+      "caption": "Slavia Prag gewinnt 5:3 in München 🤯 19 Jahre ohne Champions-League-Sieg, dann beendet ein 19-Jähriger Bayerns Heimserie. Zufall oder Bayern-Krise? 1 = Zufall, 2 = Krise 👇 #fcbayern #slaviaprag #championsleague #bayern #fußball",
+      "youtube_title": "3:5! Slavia Prag schockt Bayern in München 🤯 #shorts",
       "posted": false
     }
   ]
