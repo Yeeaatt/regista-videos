@@ -360,7 +360,7 @@
       "posted": false
     },
     {
-      "date": "2026-12-12",
+      "date": "hold-2026-12-12",
       "lang": "en",
       "day": 10,
       "format": "story",
@@ -389,7 +389,7 @@
       "file": "videos/v2/d13_en.mp4",
       "video_url": "https://yeeaatt.github.io/regista-videos/videos/v2/d13_en.mp4",
       "caption": "Slavia Prague hadn't won a Champions League game in 19 years. Then they scored five in Munich 🤯 Bayern 3-5 Slavia. Fluke or Bayern crisis? 1 = fluke, 2 = crisis 👇 #bayern #slaviaprague #championsleague #football #ucl",
-      "youtube_title": "Bayern 3-5 Slavia Prague: The Night a Record Died 🤯 #shorts",
+      "youtube_title": "Bayern 3-5 Slavia Prague: The Night a Record Fell 🤯 #shorts",
       "posted": false
     },
     {
@@ -401,6 +401,17 @@
       "video_url": "https://yeeaatt.github.io/regista-videos/videos/v2/d13_de.mp4",
       "caption": "Mbappé trifft nach 83 Sekunden, Real führt nach 4 Minuten 2:0 in London 🤯 Sechs Tore in einer Halbzeit, danach keins mehr. Gewinnt Real die Champions League? 1 = ja, 2 = nein 👇 #realmadrid #arsenal #mbappe #championsleague #fußball",
       "youtube_title": "6 Tore in 45 Minuten: Real zerlegt Arsenal 🤯 #shorts",
+      "posted": false
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "en",
+      "day": "v2-7",
+      "format": "v2-story",
+      "file": "videos/v2/d12_en.mp4",
+      "video_url": "https://yeeaatt.github.io/regista-videos/videos/v2/d12_en.mp4",
+      "caption": "Mbappé scores after 83 seconds and Real lead 2-0 in London after four minutes 🤯 Six goals in one half, then none at all. Arsenal 2-4 Real Madrid. Do Real win the Champions League? 1 = yes, 2 = no 👇 #realmadrid #arsenal #mbappe #championsleague #football",
+      "youtube_title": "6 Goals in 45 Minutes: Real Stun Arsenal in London 🤯 #shorts",
       "posted": false
     }
   ]
